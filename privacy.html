@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy | SaberKonnect</title>
+<meta name="description" content="SaberKonnect Privacy Policy — how we collect, use, store, share and protect personal information, in compliance with POPIA." />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<!--
+  ═══════════════════════════════════════════════════════════════════
+  REVIEW BEFORE UPLOAD — SaberKonnect Privacy Policy
+  ═══════════════════════════════════════════════════════════════════
+  Items marked (1)–(5) are the only ones you may need to edit.
+  Search for the exact text shown and change it if needed.
+
+  (1) EFFECTIVE DATE  →  search: "Effective date"
+      Currently: 1 March 2026. Change if different.
+
+  (2) REGISTRATION NUMBER  →  search: "2026/795293/07"
+      Confirm against your CIPC certificate before publishing.
+
+  (3) INFORMATION OFFICER  →  search: "Information Officer"
+      POPIA expects the Information Officer to be registered with
+      the Information Regulator. Naming the person is optional;
+      role-based is acceptable.
+
+  (4) PHYSICAL ADDRESS  →  search: "Greenway"
+      Confirm: Number 5 Greenway, Pinelands, 7490, Cape Town.
+
+  (5) EMAIL  →  search: "hello@saberkonnect.co.za"
+      This file uses .co.za.
+
+  NOTE: This version covers human healthcare practitioners (HPCSA)
+  only. Veterinary practice (SAVC) is intentionally omitted. If you
+  add veterinary services later, search this file for "HPCSA" and
+  add SAVC alongside each reference.
+
+  AFTER YOU UPLOAD THIS FILE:
+  · Add the legal links to the footer of index.html (snippet
+    provided separately).
+  · On index.html, remove "vets"/"vet" claims and change the trust
+    badges from "HPCSA · SAHPRA" to "HPCSA" alone. (SAHPRA regulates
+    medicines and devices, not practitioners.)
+  ═══════════════════════════════════════════════════════════════════
+-->
+
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root{
+    --teal:#0d5c4b; --teal-dark:#083f33; --sand:#f5efe6;
+    --charcoal:#1f2a2e; --gold:#c9a227; --white:#ffffff;
+    --muted:#5c6b6f; --radius:18px; --max:1160px;
+  }
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--charcoal); background:var(--sand); line-height:1.65;
+  }
+  .container{ max-width:var(--max); margin:0 auto; padding:0 1.5rem; }
+  h1,h2,h3{ line-height:1.25; color:var(--teal-dark); }
+  a{ text-decoration:none; color:inherit; }
+  section{ padding:4.5rem 0; }
+
+  /* HEADER & LOGO LOCKUP */
+  header{ background:var(--white); position:sticky; top:0; z-index:50; border-bottom:1px solid #e6ded2; }
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:1rem 0; flex-wrap:wrap; gap:1rem; }
+
+  .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .logo img { height: 50px; width: auto; display: block; }
+  .logo-text {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--teal-dark);
+    letter-spacing: -0.5px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+  }
+  .logo-text span { color: var(--gold); }
+
+  .nav ul{ display:flex; list-style:none; gap:1.8rem; flex-wrap:wrap; font-weight:500; font-size:.98rem; }
+  .nav ul a:hover{ color:var(--teal); }
+  .nav-cta{ background:var(--teal); color:#fff; padding:.6rem 1.3rem; border-radius:30px;
+    font-weight:600; font-size:.9rem; transition:.2s; white-space: nowrap; }
+  .nav-cta:hover{ background:var(--teal-dark); }
+
+  /* POLICY HERO */
+  .policy-hero{
+    background:linear-gradient(160deg,#ffffff 0%,#f0f7f4 100%);
+    padding:3.5rem 0 2.5rem;
+    border-bottom:1px solid #e6ded2;
+  }
+  .back-link{
+    display:inline-block; margin-bottom:1rem;
+    color:var(--teal); font-weight:600; font-size:.9rem;
+  }
+  .back-link:hover{ color:var(--teal-dark); }
+  .policy-hero h1{
+    font-size:2.4rem; font-weight:800; letter-spacing:-0.8px; margin-bottom:.6rem;
+  }
+  .policy-meta{
+    color:var(--muted); font-size:.92rem; line-height:1.6;
+  }
+  .policy-meta strong{ color:var(--teal-dark); }
+
+  /* POLICY BODY */
+  .policy-body{ padding:3rem 0 4.5rem; }
+  .policy-inner{
+    max-width:820px; margin:0 auto;
+    background:#fff; border:1px solid #e6ded2; border-radius:var(--radius);
+    padding:2.8rem 2.6rem;
+    box-shadow:0 20px 40px -30px rgba(8,63,51,.2);
+  }
+  .policy-inner h2{
+    font-size:1.35rem; margin:2.2rem 0 .7rem;
+    padding-top:1.6rem; border-top:1px solid #f0e8da;
+  }
+  .policy-inner h2:first-child{ margin-top:0; padding-top:0; border-top:none; }
+  .policy-inner h3{
+    font-size:1.05rem; margin:1.4rem 0 .5rem; color:var(--teal);
+  }
+  .policy-inner p{
+    color:var(--charcoal); margin-bottom:.9rem; font-size:.97rem;
+  }
+  .policy-inner ul{ margin:.3rem 0 1rem 1.4rem; }
+  .policy-inner li{ margin-bottom:.4rem; font-size:.95rem; color:var(--charcoal); }
+  .policy-inner a{ color:var(--teal); text-decoration:underline; }
+  .policy-inner a:hover{ color:var(--teal-dark); }
+  .policy-inner .last-updated{
+    display:inline-block; margin-top:1.4rem; padding:.5rem 1rem;
+    background:var(--sand); border-radius:30px; font-size:.82rem; color:var(--muted);
+  }
+
+  /* FOOTER */
+  footer{ background:#0b2420; color:#c7d8d3; padding:3rem 0 2rem; font-size:.92rem; }
+  .foot-grid{ display:grid; grid-template-columns:2fr 1fr 1fr; gap:2rem; margin-bottom:2rem; }
+  footer h4{ color:#fff; font-size:1rem; margin-bottom:.8rem; }
+  footer a{ color:#c7d8d3; } footer a:hover{ color:var(--gold); }
+  footer ul{ list-style:none; } footer li{ padding:.25rem 0; }
+  .copyright{ border-top:1px solid rgba(255,255,255,.1); padding-top:1.4rem;
+    text-align:center; color:#8fa9a3; font-size:.85rem; }
+
+  .legal-links{ text-align:center; margin-top:1.2rem; font-size:.82rem; color:#8fa9a3; }
+  .legal-links a{ color:#a9c1bb; } .legal-links a:hover{ color:var(--gold); }
+  .legal-note{
+    text-align:center; margin-top:.5rem; font-size:.78rem; color:#7f9892;
+    max-width:640px; margin-left:auto; margin-right:auto;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width:820px){
+    .nav { flex-direction: column; gap: 1rem; }
+    .logo img { height: 40px; }
+    .logo-text { font-size: 1.3rem; }
+
+    .nav ul { justify-content: center; gap: 1rem; font-size: .9rem; }
+    .nav-cta { width: 100%; text-align: center; padding: .8rem; }
+
+    .policy-hero{ padding:2.5rem 0 2rem; }
+    .policy-hero h1{ font-size:1.9rem; }
+    .policy-inner{ padding:2rem 1.4rem; }
+    .policy-inner h2{ font-size:1.2rem; }
+
+    .foot-grid{ grid-template-columns:1fr; text-align: center; }
+    .foot-grid p { margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+
+    <a href="index.html" class="logo">
+      <img src="logo.png" alt="SaberKonnect Logo">
+      <div class="logo-text">Saber<span>Konnect</span></div>
+    </a>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="healthcare.html">Healthcare</a></li>
+      <li><a href="tourism.html">Tourism</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Enquire</a>
+  </div>
+</header>
+
+<!-- POLICY HERO -->
+<section class="policy-hero">
+  <div class="container">
+    <a href="index.html" class="back-link">← Back to Home</a>
+    <h1>Privacy Policy</h1>
+    <p class="policy-meta">
+      <strong>SaberKonnect (Pty) Ltd</strong> · Registration 2026/795293/07<br>
+      Effective date: 1 March 2026 · Version 1.0
+    </p>
+  </div>
+</section>
+
+<!-- POLICY BODY -->
+<section class="policy-body">
+  <div class="container">
+    <div class="policy-inner">
+
+      <h2>Introduction</h2>
+      <p>SaberKonnect (Pty) Ltd ("SaberKonnect", "we", "us") is the responsible party for personal information processed through this platform. The platform connects users with healthcare practitioners registered with the Health Professions Council of South Africa (HPCSA), and facilitates wellness tourism journeys.</p>
+      <p>This policy explains how SaberKonnect collects, uses, stores, shares and protects personal information. It complies with the Protection of Personal Information Act 4 of 2013 ("POPIA").</p>
+
+      <h2>Personal Information We Collect</h2>
+      <h3>From practitioners</h3>
+      <ul>
+        <li><strong>Identity information:</strong> full name, identity number, date of birth.</li>
+        <li><strong>Professional information:</strong> HPCSA registration number, qualifications, specialist category.</li>
+        <li><strong>Contact information:</strong> email address, mobile number, physical practice address.</li>
+        <li><strong>Financial information:</strong> bank account details for practitioner payouts.</li>
+        <li><strong>Platform usage information:</strong> login records, session logs, device information.</li>
+      </ul>
+
+      <h3>From users</h3>
+      <ul>
+        <li><strong>Identity information:</strong> full name and email address.</li>
+        <li><strong>Contact information:</strong> mobile number.</li>
+        <li><strong>Wellness tourism information:</strong> destination preferences and booking details.</li>
+        <li><strong>Payment information:</strong> card details processed by a third-party payment provider.</li>
+      </ul>
+
+      <h3>From testimonial submitters</h3>
+      <p>SaberKonnect collects health information from users who submit patient testimonials. POPIA section 26 classifies health information as special personal information. SaberKonnect processes health information only with the explicit consent of the data subject. POPIA section 27 provides the exclusions which permit processing. Consent is the applicable exclusion for testimonial data.</p>
+
+      <h2>Sources of Personal Information</h2>
+      <p>SaberKonnect collects personal information directly from the data subject. Practitioners supply identity, professional, contact and financial information during registration. Users supply identity, contact and booking information during account creation and checkout. Users supply health information when they submit a testimonial. SaberKonnect collects platform usage information automatically through cookies and server logs.</p>
+
+      <h2>Purposes of Processing</h2>
+      <p>SaberKonnect processes practitioner information to verify HPCSA registration status. Verification protects users from unregistered practitioners. SaberKonnect processes practitioner information to list practitioners on the platform and to process payouts. SaberKonnect processes user information to create accounts, process bookings, and deliver wellness tourism services. SaberKonnect processes user information to send booking confirmations and service updates. SaberKonnect processes testimonial information to display patient experiences on the platform. SaberKonnect processes platform usage information to maintain security, detect fraud, and improve the website.</p>
+
+      <h2>Legal Basis for Processing</h2>
+      <p>POPIA section 11 sets the lawful grounds for processing personal information. SaberKonnect relies on the following grounds:</p>
+      <ul>
+        <li><strong>Performance of a contract</strong> — when a user books a wellness tourism journey.</li>
+        <li><strong>Compliance with a legal obligation</strong> — when SaberKonnect verifies HPCSA registration.</li>
+        <li><strong>Consent</strong> — when a user submits a testimonial or subscribes to marketing communications.</li>
+        <li><strong>Legitimate interest</strong> — when SaberKonnect monitors platform security and prevents fraud.</li>
+      </ul>
+
+      <h2>Recipients of Personal Information</h2>
+      <p>SaberKonnect shares personal information with the following categories of recipients:</p>
+      <ul>
+        <li><strong>Payment processors</strong> — receive financial information to process practitioner payouts and user bookings.</li>
+        <li><strong>Cloud hosting providers</strong> — receive platform data to operate the website.</li>
+        <li><strong>Email service providers</strong> — receive contact information to deliver transactional messages.</li>
+        <li><strong>HPCSA</strong> — receives practitioner registration information for verification purposes.</li>
+      </ul>
+      <p>SaberKonnect does not sell personal information to third parties.</p>
+
+      <h2>Cross-Border Transfers</h2>
+      <p>POPIA section 72 restricts the transfer of personal information outside South Africa. SaberKonnect transfers personal information to cloud hosting providers located outside South Africa only where the recipient is subject to a law or binding agreement which provides an adequate level of protection substantially similar to POPIA, or where the data subject consents and the transfer is otherwise lawful.</p>
+
+      <h2>Retention of Personal Information</h2>
+      <ul>
+        <li><strong>Practitioner information:</strong> retained for the duration of the practitioner account and for five years thereafter, to comply with tax and professional record-keeping obligations.</li>
+        <li><strong>User booking information:</strong> retained for five years, to comply with tax obligations.</li>
+        <li><strong>Testimonial information:</strong> retained until the user withdraws consent.</li>
+        <li><strong>Platform usage information:</strong> retained for twelve months, for security and audit purposes.</li>
+      </ul>
+
+      <h2>Security Measures</h2>
+      <p>POPIA section 19 requires SaberKonnect to implement technical and organisational measures to secure personal information. SaberKonnect implements role-based access controls on practitioner and testimonial records, encrypts data in transit using HTTPS, maintains audit logs of access to personal information, and trains staff on data protection obligations.</p>
+      <p>SaberKonnect notifies the Information Regulator and affected data subjects of any security compromise as soon as reasonably possible after discovery, as required by POPIA section 22.</p>
+
+      <h2>Children's Personal Information</h2>
+      <p>SaberKonnect does not knowingly collect personal information from children under 18 without the consent of a competent person, as required by POPIA sections 34 and 35.</p>
+
+      <h2>Data Subject Rights</h2>
+      <p>POPIA grants data subjects the following rights:</p>
+      <ul>
+        <li><strong>Access (section 5):</strong> you may request access to your personal information. Submit an access request to the Information Officer; SaberKonnect responds within 30 days.</li>
+        <li><strong>Correction (section 24):</strong> you may request correction of inaccurate information.</li>
+        <li><strong>Deletion (section 24):</strong> you may request deletion of information which is no longer necessary, where consent is withdrawn, or where processing is unlawful.</li>
+        <li><strong>Objection (section 11(3)):</strong> you may object to processing based on legitimate interest.</li>
+        <li><strong>Direct marketing (section 69):</strong> you may object to direct marketing at any time.</li>
+        <li><strong>Complaints:</strong> you may lodge a complaint with the Information Regulator at <a href="https://inforegulator.org.za" target="_blank" rel="noopener">https://inforegulator.org.za</a>.</li>
+      </ul>
+
+      <h2>Cookies and Direct Marketing</h2>
+      <p>SaberKonnect uses cookies for session management, security and analytics. SaberKonnect obtains consent before placing non-essential cookies. SaberKonnect sends marketing communications only to data subjects who provide prior opt-in consent. A data subject may unsubscribe from marketing communications at any time.</p>
+
+      <h2>HPCSA Compliance</h2>
+      <p>SaberKonnect verifies practitioner registration status with the HPCSA before listing a practitioner on the platform. SaberKonnect moderates testimonials to remove comparative superiority claims which constitute canvassing under HPCSA ethical guidelines. SaberKonnect displays a disclaimer which states that the platform does not provide medical advice.</p>
+
+      <h2>Changes to This Policy</h2>
+      <p>SaberKonnect reviews this policy annually and after any material change to its data processing activities. SaberKonnect publishes the current version on the website. The effective date appears at the top of this policy.</p>
+
+      <h2>Contact Details</h2>
+      <p>
+        <strong>Information Officer</strong><br>
+        SaberKonnect (Pty) Ltd<br>
+        Email: <a href="mailto:hello@saberkonnect.co.za">hello@saberkonnect.co.za</a><br>
+        Address: Number 5 Greenway, Pinelands, 7490, Cape Town, South Africa
+      </p>
+      <p>Complaints may also be lodged with the Information Regulator at <a href="https://inforegulator.org.za" target="_blank" rel="noopener">https://inforegulator.org.za</a>.</p>
+
+      <span class="last-updated">Last updated: 1 March 2026 · Version 1.0</span>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>SaberKonnect</h4>
+        <p style="max-width:340px; color:#a9c1bb;">Know. Vet. Explore. Verified healthcare and wellness travel — proudly South African, built for the world.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="healthcare.html">Healthcare Trust</a></li>
+          <li><a href="tourism.html">Wellness Tourism</a></li>
+          <li><a href="trust.html">Our Sources</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@saberkonnect.co.za">hello@saberkonnect.co.za</a></li>
+          <li>South Africa</li>
+          <li><a href="#">www.saberkonnect.co.za</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal-links">
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms of Use</a> ·
+      <a href="paia.html">PAIA Manual</a> ·
+      <a href="cookies.html">Cookie Policy</a>
+    </div>
+    <p class="legal-note">SaberKonnect does not provide medical advice. Always consult a registered healthcare practitioner.</p>
+    <div class="copyright">© 2026 SaberKonnect. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
